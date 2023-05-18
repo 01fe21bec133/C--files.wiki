@@ -12,6 +12,7 @@ struct queue
     int items[SIZE];
 
 };
+
 void createqueue(struct queue*Q)
 
 {
@@ -28,6 +29,7 @@ int isEmpty(struct queue*Q)
 
     return 0;
 }
+
 int isFull(struct queue *Q)
 
 {
@@ -39,10 +41,12 @@ int isFull(struct queue *Q)
 void insert(struct queue*Q,int x)
 {
     if(isFull(Q))
+
         printf("Queue is full\n");
     else
     {
         Q->rear++;
+
         Q->items[Q->rear]=x;
     }
 }

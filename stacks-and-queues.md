@@ -327,6 +327,5 @@ int main()
         }
     }
 }
-![Screenshot (70)](https://github.com/01fe21bec133/C--files/assets/131394040/d7b18865-23ce-4cdc-b071-be810d2e9320)
 
 

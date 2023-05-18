@@ -36,6 +36,7 @@ int isFull(struct queue *Q)
         return 0;
 }
 
+
 void insert(struct queue*Q,int x)
 {
     if(isFull(Q))

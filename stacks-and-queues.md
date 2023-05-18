@@ -9,7 +9,6 @@
 struct queue
 {
     int front,rear;
-
     int items[SIZE];
 
 };
@@ -17,9 +16,7 @@ void createqueue(struct queue*Q)
 
 {
     Q->front=0;
-
     Q->rear=-1;
-
 }
 
 int isEmpty(struct queue*Q)

@@ -24,10 +24,8 @@ int isEmpty(struct queue*Q)
 
 {
     if(Q->front>Q->rear)
-
-        return 1;
-
-    return 0;
+    return 1;
+return 0;
 }
 
 int isFull(struct queue *Q)
@@ -35,7 +33,7 @@ int isFull(struct queue *Q)
 {
     if(Q->rear==(SIZE-1))
         return 1;
-    return 0;
+        return 0;
 }
 
 void insert(struct queue*Q,int x)

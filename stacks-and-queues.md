@@ -1,8 +1,11 @@
 1)  LINEAR QUEUE USING FILE:
 
 #include<stdio.h>
+
 #include<stdlib.h>
+
 #define SIZE 30
+
 struct queue
 {
     int front,rear;
@@ -43,6 +46,7 @@ int dlt(struct queue *Q)
         return x;
 
 }
+
 void display(struct queue*Q)
 {
      FILE *fp4 = fopen("queue.txt", "w");
@@ -53,6 +57,7 @@ void display(struct queue*Q)
             fprintf(fp4, "%d ", Q->items[i]);
         }
 }
+
 int main()
 {
     struct queue Q;
@@ -92,11 +97,15 @@ int main()
     }
 }
 
+
 2) CIRCULAR QUEUE USING FILE
 
 #include<stdio.h>
+
 #include<stdlib.h>
+
 #include<string.h>
+
 #define size 3
 
 struct queue
@@ -120,6 +129,7 @@ int isEmpty(struct queue *q)
     return 0;
 }
 
+
 void enqueue(struct queue *q,int e)
 {
     if((q->rear+1)%size==q->front)
@@ -132,6 +142,7 @@ void enqueue(struct queue *q,int e)
         q->data[q->rear]=e;
         printf("\n%d",q->data[q->rear]);
 }
+
 
 int dequeue(struct queue *q)
 {
@@ -158,6 +169,7 @@ int dequeue(struct queue *q)
     }
 }
 
+
 void display(struct queue *q)
 {
     int i;
@@ -167,6 +179,7 @@ void display(struct queue *q)
     }
     printf("%d",q->data[i]);
 }
+
 
 int main()
 {
@@ -199,11 +212,15 @@ int main()
         }
     }
 }
+
 3) STACK USING TOP=0 ( USING FILE)
 
 #include<stdio.h>
+
 #include<stdlib.h>
+
 #define SIZE 30
+
 struct queue
 {
     int front,rear;
@@ -214,6 +231,7 @@ void createqueue(struct queue*Q)
     Q->front=0;
     Q->rear=-1;
 }
+
 int isEmpty(struct queue*Q)
 {
     if(Q->front>Q->rear)
@@ -226,6 +244,7 @@ int isFull(struct queue *Q)
         return 1;
     return 0;
 }
+
 void insert(struct queue*Q,int x)
 {
     if(isFull(Q))
@@ -236,6 +255,7 @@ void insert(struct queue*Q,int x)
         Q->items[Q->rear]=x;
     }
 }
+
 int dlt(struct queue *Q)
 {
     int x;
@@ -254,6 +274,7 @@ void display(struct queue*Q)
             fprintf(fp4, "%d ", Q->items[i]);
         }
 }
+
 int main()
 {
     struct queue Q;
@@ -261,6 +282,7 @@ int main()
     FILE* fp2 = fopen("insert.txt", "w");
     FILE* fp3 = fopen("dlt.txt", "w");
     createqueue(&Q);
+
     while(1)
     {
          printf("enter the choice\n");

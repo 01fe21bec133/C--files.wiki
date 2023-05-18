@@ -9,25 +9,36 @@
 struct queue
 {
     int front,rear;
+
     int items[SIZE];
+
 };
 void createqueue(struct queue*Q)
+
 {
     Q->front=0;
+
     Q->rear=-1;
+
 }
+
 int isEmpty(struct queue*Q)
+
 {
     if(Q->front>Q->rear)
+
         return 1;
+
     return 0;
 }
 int isFull(struct queue *Q)
+
 {
     if(Q->rear==(SIZE-1))
         return 1;
     return 0;
 }
+
 void insert(struct queue*Q,int x)
 {
     if(isFull(Q))
@@ -38,6 +49,7 @@ void insert(struct queue*Q,int x)
         Q->items[Q->rear]=x;
     }
 }
+
 int dlt(struct queue *Q)
 {
     int x;
@@ -46,6 +58,7 @@ int dlt(struct queue *Q)
         return x;
 
 }
+
 
 void display(struct queue*Q)
 {

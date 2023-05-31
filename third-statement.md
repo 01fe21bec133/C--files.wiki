@@ -4,7 +4,8 @@
 
 int i,j,k;
 
-void read(int ma[] int row, int column) {
+void read(int ma[] int row, int column) 
+{
 
 
 printf("\nEnter elements: \n");
@@ -17,6 +18,7 @@ for ( i = 0; i < row; ++i)
       scanf("%d", &ma[i][j]);
    }
 }
+
 }
 
 void multiply(int a[],int b[],int c[],int r1, int c1, int r2, int c2)
@@ -40,10 +42,10 @@ for (i = 0; i < r1; ++i)
       }
    }
 }
+
 }
 
 void display(int c[], int row, int column)
-
 {
 
   printf("\nOutput Matrix:\n");
@@ -56,30 +58,30 @@ void display(int c[], int row, int column)
            printf("\n");
      }
   }
+
 }
 
 int main()
 {
 
-int a[10][10], b[10][10], c[10][10], r1, c1, r2, c2;
-printf("Enter rows and column for the first matrix: ");
-scanf("%d %d", &r1, &c1);
-printf("Enter rows and column for the second matrix: ");
-scanf("%d %d", &r2, &c2);
-while (c1 != r2)
- {
+   int a[10][10], b[10][10], c[10][10], r1, c1, r2, c2;
+   printf("Enter rows and column for the first matrix: ");
+   scanf("%d %d", &r1, &c1);
+   printf("Enter rows and column for the second matrix: ");
+   scanf("%d %d", &r2, &c2);
+   while (c1 != r2)
+  {
+  
    printf("Error! Enter rows and columns again.\n");
    printf("Enter rows and columns for the first matrix: ");
    scanf("%d%d", &r1, &c1);
    printf("Enter rows and columns for the second matrix: ");
    scanf("%d%d", &r2, &c2);
 }
-read(a, r1, c1);
-read(b, r2, c2);
-multiply
-
-(a, b, c, r1, c1, r2, c2);
-display(c, r1, c2);
+   read(a, r1, c1);
+   read(b, r2, c2);
+   multiply (a, b, c, r1, c1, r2, c2);
+   display(c, r1, c2);
 
 return 0;
 

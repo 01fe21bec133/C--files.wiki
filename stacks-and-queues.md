@@ -71,6 +71,14 @@ void display(struct queue*Q)
         }
 }
 
+
+
+
+
+
+
+
+
 int main()
 {
     struct queue Q;
@@ -109,10 +117,6 @@ int main()
         }
     }
 }
-![Screenshot (71)](https://github.com/01fe21bec133/C--files/assets/131394040/f9799143-0346-4b49-a871-1801fc748b03)
-![Screenshot (74)](https://github.com/01fe21bec133/C--files/assets/131394040/24c8ef64-5304-477a-ab14-cf2d0b827366)
-![Screenshot (76)](https://github.com/01fe21bec133/C--files/assets/131394040/775c6bc6-e318-4859-8848-66fffe27c72b)
-
 
 2) CIRCULAR QUEUE USING FILE
 
@@ -123,6 +127,7 @@ int main()
 #include<string.h>
 
 #define size 3
+
 
 struct queue
 {
@@ -198,6 +203,7 @@ void display(struct queue *q)
 
 
 int main()
+
 {
     struct queue *q,q1;
     q=&q1;

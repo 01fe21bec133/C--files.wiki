@@ -15,6 +15,7 @@ for ( i = 0; i < row; ++i)
    for ( j = 0; j < column; ++j)
     {
       printf("Enter a%d%d: ", i + 1, j + 1);
+
       scanf("%d", &ma[i][j]);
    }
 }
@@ -49,12 +50,18 @@ void display(int c[], int row, int column)
 {
 
   printf("\nOutput Matrix:\n");
+
   for ( i = 0; i < row; ++i)
+
        {
+
      for ( j = 0; j < column; ++j)
+
      {
         printf("%d  ", c[i][j]);
+
         if (j == column - 1)
+
            printf("\n");
      }
   }
@@ -65,22 +72,37 @@ int main()
 {
 
    int a[10][10], b[10][10], c[10][10], r1, c1, r2, c2;
+
+
    printf("Enter rows and column for the first matrix: ");
+
    scanf("%d %d", &r1, &c1);
+
    printf("Enter rows and column for the second matrix: ");
+
    scanf("%d %d", &r2, &c2);
+
    while (c1 != r2)
   {
   
    printf("Error! Enter rows and columns again.\n");
+
+
    printf("Enter rows and columns for the first matrix: ");
+
    scanf("%d%d", &r1, &c1);
+
    printf("Enter rows and columns for the second matrix: ");
+
    scanf("%d%d", &r2, &c2);
 }
    read(a, r1, c1);
+
+
    read(b, r2, c2);
+
    multiply (a, b, c, r1, c1, r2, c2);
+
    display(c, r1, c2);
 
 return 0;

@@ -298,6 +298,8 @@ void display(struct queue*Q)
 }
 
 int main()
+
+
 {
     struct queue Q;
     int x,n,ch;

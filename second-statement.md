@@ -25,7 +25,6 @@ WITHOUT FILE
 int string_ould(char str[]);
 
 int main()
-
 {
 
     char str[10][100];
@@ -45,7 +44,6 @@ int main()
         q++;
       }
   }
-
 if(q==0)
 printf("ZERO. There are no lines with the pattern 'ould'\n");
 return 0;

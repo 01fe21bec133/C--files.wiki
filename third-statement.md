@@ -4,7 +4,8 @@
 
 int i,j,k;
 
-void read(int [ma[]](https://github.com/V-01fe21bec107/C-Files/wiki/10), int row, int column) {
+void read(int ma[] int row, int column) {
+
 
 printf("\nEnter elements: \n");
 
@@ -18,7 +19,7 @@ for ( i = 0; i < row; ++i)
 }
 }
 
-void multiply(int [a[]](https://github.com/V-01fe21bec107/C-Files/wiki/10),int [b[]](https://github.com/V-01fe21bec107/C-Files/wiki/10),int [c[]](https://github.com/V-01fe21bec107/C-Files/wiki/10),int r1, int c1, int r2, int c2)
+void multiply(int a[],int b[],int c[],int r1, int c1, int r2, int c2)
 
 {
 
@@ -41,7 +42,7 @@ for (i = 0; i < r1; ++i)
 }
 }
 
-void display(int [c[]](https://github.com/V-01fe21bec107/C-Files/wiki/10), int row, int column)
+void display(int c[], int row, int column)
 
 {
 
@@ -57,7 +58,8 @@ void display(int [c[]](https://github.com/V-01fe21bec107/C-Files/wiki/10), int r
   }
 }
 
-int main(){
+int main()
+{
 
 int a[10][10], b[10][10], c[10][10], r1, c1, r2, c2;
 printf("Enter rows and column for the first matrix: ");
@@ -80,4 +82,6 @@ multiply
 display(c, r1, c2);
 
 return 0;
+
+
 }

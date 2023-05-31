@@ -45,9 +45,11 @@ int main()
         q++;
       }
   }
+
 if(q==0)
 printf("ZERO. There are no lines with the pattern 'ould'\n");
 return 0;
+
 
 }
 

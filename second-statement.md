@@ -17,6 +17,7 @@ Re-mould it nearer to the Heart’s Desire
 
 WITHOUT FILE
 
+
 #include<stdio.h>
 
 #include<stdlib.h>
@@ -43,17 +44,10 @@ int main()
         puts(str[m]);
         q++;
       }
-    }
-
-    
+  }
 if(q==0)
-
-
-        printf("ZERO. There are no lines with the pattern 'ould'\n");
-
-
-
-    return 0;
+printf("ZERO. There are no lines with the pattern 'ould'\n");
+return 0;
 
 }
 

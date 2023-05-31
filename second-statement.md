@@ -52,7 +52,6 @@ printf("ZERO. There are no lines with the pattern 'ould'\n");
 
 return 0;
 
-
 }
 
 int string_ould(char str[])

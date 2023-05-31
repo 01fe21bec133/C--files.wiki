@@ -75,9 +75,9 @@ int string_ould(char str[])
 #include<stdlib.h>
 
 int main()
-
 {
-    FILE *fp1,*fp2;
+    
+FILE *fp1,*fp2;
 
     int k=0,l=0,i=0,m,q;
     char str[10][1000],temp[1000];
@@ -128,4 +128,6 @@ int main()
 
     fclose(fp2);
     return 0;
+
+
     }

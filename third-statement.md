@@ -7,7 +7,6 @@ int i,j,k;
 void read(int ma[] int row, int column) 
 {
 
-
 printf("\nEnter elements: \n");
 
 for ( i = 0; i < row; ++i)
@@ -19,6 +18,7 @@ for ( i = 0; i < row; ++i)
       scanf("%d", &ma[i][j]);
    }
 }
+
 
 }
 

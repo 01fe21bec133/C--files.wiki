@@ -9,6 +9,7 @@ Ah, Dear! could you and I with Fate conspire
 	Would not we shatter it to bits -- and then 
 	Re-mould it nearer to the Heart’s Desire
 
+Use user-defined functions and display the lines having the matched pattern of letters
 Pattern: “ould”
 	
 Ah, Dear! could you and I with Fate conspire
@@ -44,8 +45,11 @@ int main()
         q++;
       }
   }
+
 if(q==0)
+
 printf("ZERO. There are no lines with the pattern 'ould'\n");
+
 return 0;
 
 

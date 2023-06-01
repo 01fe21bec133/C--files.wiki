@@ -383,27 +383,42 @@ int main()
 
 #include <stdlib.h>
 
-struct Node {
+struct Node
+
+{
+   
     int data;
     struct Node* next;
     struct Node* prev;
 };
 
-struct Deque {
+struct Deque 
+
+{
+   
     struct Node* front;
     struct Node* rear;
 };
 
-void initDeque(struct Deque* deque) {
+void initDeque(struct Deque* deque)
+
+ {
+   
     deque->front = NULL;
     deque->rear = NULL;
 }
 
-int isEmpty(struct Deque* deque) {
-    return (deque->front == NULL);
+int isEmpty(struct Deque* deque)
+
+ {
+    
+   return (deque->front == NULL);
 }
 
-void insertFront(struct Deque* deque, int data) {
+void insertFront(struct Deque* deque, int data)
+
+ {
+    
     struct Node* newNode = (struct Node*)malloc(sizeof(struct Node));
     newNode->data = data;
     newNode->next = deque->front;
@@ -418,7 +433,10 @@ void insertFront(struct Deque* deque, int data) {
     }
 }
 
-void insertRear(struct Deque* deque, int data) {
+void insertRear(struct Deque* deque, int data)
+
+ {
+    
     struct Node* newNode = (struct Node*)malloc(sizeof(struct Node));
     newNode->data = data;
     newNode->next = NULL;
@@ -433,8 +451,11 @@ void insertRear(struct Deque* deque, int data) {
     }
 }
 
-int deleteFront(struct Deque* deque) {
-    if (isEmpty(deque)) {
+int deleteFront(struct Deque* deque)
+
+ {
+    
+       if (isEmpty(deque)) {
         printf("Deque is empty!\n");
         return -1;
     }
@@ -453,8 +474,11 @@ int deleteFront(struct Deque* deque) {
     return data;
 }
 
-int deleteRear(struct Deque* deque) {
-    if (isEmpty(deque)) {
+int deleteRear(struct Deque* deque) 
+
+{
+   
+       if (isEmpty(deque)) {
         printf("Deque is empty!\n");
         return -1;
     }
@@ -473,8 +497,11 @@ int deleteRear(struct Deque* deque) {
     return data;
 }
 
-void printDeque(struct Deque* deque) {
-    if (isEmpty(deque)) {
+void printDeque(struct Deque* deque) 
+
+{
+   
+       if (isEmpty(deque)) {
         printf("Deque is empty!\n");
         return;
     }
@@ -487,7 +514,10 @@ void printDeque(struct Deque* deque) {
     printf("\n");
 }
 
-void saveDequeToFile(struct Deque* deque, const char* filename) {
+void saveDequeToFile(struct Deque* deque, const char* filename)
+
+ {
+    
     FILE* file = fopen(filename, "w");
     if (file == NULL) {
         printf("Failed to open file!\n");
@@ -503,7 +533,10 @@ void saveDequeToFile(struct Deque* deque, const char* filename) {
     fclose(file);
 }
 
-void loadDequeFromFile(struct Deque* deque, const char* filename) {
+void loadDequeFromFile(struct Deque* deque, const char* filename) 
+
+{
+   
     FILE* file = fopen(filename, "r");
     if (file == NULL) {
         printf("Failed to open file!\n");

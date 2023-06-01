@@ -292,8 +292,8 @@ int isFull(struct queue *Q)
 
 {
    
- if(Q->rear==(SIZE-1))
-        return 1;
+     if(Q->rear==(SIZE-1))
+     return 1;
     return 0;
 }
 

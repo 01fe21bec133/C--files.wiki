@@ -298,10 +298,9 @@ int isFull(struct queue *Q)
 }
 
 void insert(struct queue*Q,int x)
-
 {
- 
-   if(isFull(Q))
+
+    if(isFull(Q))
     printf("Queue is full\n");
     else
     {

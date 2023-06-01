@@ -1,3 +1,4 @@
+ 1)
 1.	Write a C program to read  text lines  from the following interfaces
 a.	User input (maximum 10 lines to be read)
 b.	Files
@@ -81,6 +82,7 @@ int length(char bsentence[])
 
 
 
+2) 
 
 # WITH USING FILES
 

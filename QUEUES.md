@@ -7,7 +7,9 @@
 #define SIZE 30
 
 struct queue
+
 {
+   
     int front,rear;
     int items[SIZE];
 
@@ -16,6 +18,7 @@ struct queue
 void createqueue(struct queue*Q)
 
 {
+   
     Q->front=0;
     Q->rear=-1;
 }
@@ -23,6 +26,7 @@ void createqueue(struct queue*Q)
 int isEmpty(struct queue*Q)
 
 {
+    
     if(Q->front>Q->rear)
     return 1;
 return 0;
@@ -31,15 +35,18 @@ return 0;
 int isFull(struct queue *Q)
 
 {
-    if(Q->rear==(SIZE-1))
+        
+     if(Q->rear==(SIZE-1))
         return 1;
         return 0;
 }
 
 
 void insert(struct queue*Q,int x)
+
 {
-    if(isFull(Q))
+    
+      if(isFull(Q))
 
         printf("Queue is full\n");
     else
@@ -51,8 +58,10 @@ void insert(struct queue*Q,int x)
 }
 
 int dlt(struct queue *Q)
+
 {
-    int x;
+    
+     int x;
         x=Q->items[Q->front];
         Q->front++;
         return x;
@@ -61,7 +70,9 @@ int dlt(struct queue *Q)
 
 
 void display(struct queue*Q)
+
 {
+     
      FILE *fp4 = fopen("queue.txt", "w");
     int i;
     for(i=Q->front;i<=Q->rear;i++)

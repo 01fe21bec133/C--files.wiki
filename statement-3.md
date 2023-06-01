@@ -7,8 +7,9 @@
 #define col 10
 
 void read_ele(int a[row][col],int r,int c)
+
 {
-   
+ 
     int i,j;
     for(i=0;i<r;i++)
     {
@@ -18,10 +19,12 @@ void read_ele(int a[row][col],int r,int c)
         }
     }
 }
+
 void  multiplymatrix(int a[row][col],int r1, int c1,int b[row][col],int r2,int c2,int res[row][col])
+
 {
    
- int i,j,k;
+    int i,j,k;
     for(i=0;i<r1;i++)
     {
         for(j=0;j<c2;j++)
@@ -37,6 +40,7 @@ void  multiplymatrix(int a[row][col],int r1, int c1,int b[row][col],int r2,int c
 
 
 void displaymatrix(int res[row][col],int r,int c)
+
 {
     int i,j;
     for(i=0;i<r;i++)
@@ -51,10 +55,10 @@ void displaymatrix(int res[row][col],int r,int c)
 
 
 int main()
+
 {
    
-
- int a[row][col];
+    int a[row][col];
     int b[row][col];
     int res[row][col]={0};
     int r1,c1,r2,c2;

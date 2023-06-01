@@ -29,7 +29,8 @@ int isEmpty(struct queue*Q)
     
     if(Q->front>Q->rear)
     return 1;
-return 0;
+   return 0;
+
 }
 
 int isFull(struct queue *Q)
@@ -82,16 +83,10 @@ void display(struct queue*Q)
         }
 }
 
-
-
-
-
-
-
-
-
 int main()
+
 {
+    
     struct queue Q;
     int x,n,ch;
     FILE* fp2 = fopen("insert.txt", "w");
@@ -141,19 +136,26 @@ int main()
 
 
 struct queue
+
 {
+    
     int data[size];
     int front;
     int rear;
 };
 
 void create(struct queue *q)
+
 {
+    
     q->front=-1;
     q->rear=-1;
 }
+
 int isEmpty(struct queue *q)
+
 {
+    
     if(q->rear==-1)
     {
         return 1;
@@ -163,7 +165,9 @@ int isEmpty(struct queue *q)
 
 
 void enqueue(struct queue *q,int e)
+
 {
+    
     if((q->rear+1)%size==q->front)
     {
         printf("queue is full");
@@ -177,7 +181,9 @@ void enqueue(struct queue *q,int e)
 
 
 int dequeue(struct queue *q)
+
 {
+    
     int ele;
     if(q->rear==-1)
     {
@@ -203,7 +209,9 @@ int dequeue(struct queue *q)
 
 
 void display(struct queue *q)
+
 {
+   
     int i;
     for(i=q->front;i!=q->rear;i=(i+1)%size)
     {
@@ -216,6 +224,7 @@ void display(struct queue *q)
 int main()
 
 {
+   
     struct queue *q,q1;
     q=&q1;
     int ch,e,a,E;
@@ -255,32 +264,43 @@ int main()
 #define SIZE 30
 
 struct queue
+
 {
-    int front,rear;
+   
+     int front,rear;
     int items[SIZE];
 };
+
 void createqueue(struct queue*Q)
+
 {
+   
     Q->front=0;
     Q->rear=-1;
 }
 
 int isEmpty(struct queue*Q)
+
 {
-    if(Q->front>Q->rear)
+   
+     if(Q->front>Q->rear)
         return 1;
     return 0;
 }
+
 int isFull(struct queue *Q)
 {
-    if(Q->rear==(SIZE-1))
+   
+ if(Q->rear==(SIZE-1))
         return 1;
     return 0;
 }
 
 void insert(struct queue*Q,int x)
+
 {
-    if(isFull(Q))
+      
+       if(isFull(Q))
         printf("Queue is full\n");
     else
     {
@@ -290,15 +310,20 @@ void insert(struct queue*Q,int x)
 }
 
 int dlt(struct queue *Q)
+
 {
-    int x;
+     
+      int x;
         x=Q->items[Q->front];
         Q->front++;
         return x;
 
 }
+
 void display(struct queue*Q)
+
 {
+    
      FILE *fp4 = fopen("queue.txt", "w");
     int i;
     for(i=Q->front;i<=Q->rear;i++)
@@ -310,8 +335,8 @@ void display(struct queue*Q)
 
 int main()
 
-
 {
+    
     struct queue Q;
     int x,n,ch;
     FILE* fp2 = fopen("insert.txt", "w");

@@ -287,19 +287,22 @@ int isEmpty(struct queue*Q)
         return 1;
     return 0;
 }
+
 int isFull(struct queue *Q)
+
 {
    
  if(Q->rear==(SIZE-1))
         return 1;
     return 0;
 }
+
 void insert(struct queue*Q,int x)
 
 {
-      
-       if(isFull(Q))
-        printf("Queue is full\n");
+ 
+   if(isFull(Q))
+    printf("Queue is full\n");
     else
     {
         Q->rear++;

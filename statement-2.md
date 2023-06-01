@@ -19,7 +19,7 @@ Re-mould it nearer to the Heart’s Desire
 
 **3.**
 
-WITHOUT FILE
+# WITHOUT FILE
 
 
 #include<stdio.h>
@@ -71,8 +71,8 @@ int string_ould(char str[])
 
 }
 
-**4 **
-WITH FILE
+
+# WITH FILE
 
 #include<stdio.h>
 

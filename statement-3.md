@@ -7,11 +7,9 @@
 #define col 10
 
 void read_ele(int a[row][col],int r,int c)
-
-
 {
    
- int i,j;
+    int i,j;
     for(i=0;i<r;i++)
     {
         for(j=0;j<c;j++)

@@ -42,6 +42,7 @@ void  multiplymatrix(int a[row][col],int r1, int c1,int b[row][col],int r2,int c
 void displaymatrix(int res[row][col],int r,int c)
 
 {
+    
     int i,j;
     for(i=0;i<r;i++)
     {

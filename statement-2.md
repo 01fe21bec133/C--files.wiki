@@ -1,4 +1,4 @@
-**3.**
+
 
 2.	Re-wite the above program to find a pattern of letters in the set lines read from 
 a.	User input (maximum 10 lines to be read)
@@ -18,7 +18,7 @@ Ah, Dear! could you and I with Fate conspire
 Would not we shatter it to bits -- and then 
 Re-mould it nearer to the Heart’s Desire
 
-**4.**
+**3.**
 
 WITHOUT FILE
 
@@ -72,7 +72,8 @@ int string_ould(char str[])
 
 }
 
- WITH FILE
+**4 **
+WITH FILE
 
 #include<stdio.h>
 

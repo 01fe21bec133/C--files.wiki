@@ -1,4 +1,5 @@
-#LINEAR QUEUE
+
+# 1.LINEAR QUEUE
 
 #include<stdio.h>
 
@@ -124,7 +125,7 @@ int main()
     }
 }
 
-**2)CIRCULAR QUEUE**
+# 2 CIRCULAR QUEUE
 
 #include<stdio.h>
 
@@ -254,7 +255,7 @@ int main()
         }
     }
 }
-**4)PRIORITY QUEUE**
+# 3) PRIORITY QUEUE**
 
 #include <stdio.h>
 
@@ -378,7 +379,7 @@ int main()
     return 0;
 }
 
-**5)DOUBLE ENDED QUEUE**
+# 4) DOUBLE ENDED QUEUE**
 
 
 #include <stdlib.h>
@@ -551,7 +552,7 @@ void loadDequeFromFile(struct Deque* deque, const char* filename)
     fclose(file);
 }
 
-**6)STACK USING TOP=0**
+# 5)STACK USING TOP=0
 
 #include<stdio.h>
 

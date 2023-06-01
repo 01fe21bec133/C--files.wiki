@@ -1,4 +1,4 @@
-#**1)  LINEAR QUEUE :**
+#LINEAR QUEUE
 
 #include<stdio.h>
 

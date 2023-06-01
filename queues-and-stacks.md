@@ -287,7 +287,6 @@ int isEmpty(struct queue*Q)
         return 1;
     return 0;
 }
-
 int isFull(struct queue *Q)
 {
    
@@ -295,7 +294,6 @@ int isFull(struct queue *Q)
         return 1;
     return 0;
 }
-
 void insert(struct queue*Q,int x)
 
 {

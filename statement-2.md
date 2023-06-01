@@ -1,3 +1,5 @@
+**3.**
+
 2.	Re-wite the above program to find a pattern of letters in the set lines read from 
 a.	User input (maximum 10 lines to be read)
 b.	Files
@@ -15,6 +17,8 @@ Pattern: “ould”
 Ah, Dear! could you and I with Fate conspire
 Would not we shatter it to bits -- and then 
 Re-mould it nearer to the Heart’s Desire
+
+**4.**
 
 WITHOUT FILE
 

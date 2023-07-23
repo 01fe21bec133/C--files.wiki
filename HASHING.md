@@ -145,96 +145,177 @@ int main()
 }
 
 
+# Quadratic hashing
 
+#include <stdio.h>
 
+#include <stdlib.h>
 
+#include <string.h>
 
+#define TABLE_SIZE 10
 
+typedef struct
 
+ {
 
+    int key;
+    char value[50];
+} Record;
 
+typedef struct
 
+ {
 
+   Record* table[TABLE_SIZE];
+} HashTable;
 
+int hash(int key) 
 
+{
 
+    return key % TABLE_SIZE;
+}
 
+int quadraticProbe(int key, int i)
 
+ {
 
+    return (hash(key) + i * i) % TABLE_SIZE;
+}
 
+void initializeTable(HashTable* ht) {
+    int i;
+    for ( i = 0; i < TABLE_SIZE; i++) {
+        ht->table[i] = NULL;
+    }
+}
 
+void insertRecord(HashTable* ht, Record* record) 
 
+{
 
+    int key = record->key;
+    int index = hash(key);
+    int i = 0;
 
+    while (ht->table[index] != NULL) {
+        i++;
+        index = quadraticProbe(key, i);
+    }
 
+    ht->table[index] = record;
+}
 
+Record* searchRecord(HashTable* ht, int key)
 
 
+ {
 
+    int index = hash(key);
+    int i = 0;
 
+    while (ht->table[index] != NULL) {
+        if (ht->table[index]->key == key) {
+            return ht->table[index];
+        }
 
+        i++;
+        index = quadraticProbe(key, i);
+    }
 
+    return NULL;
+}
 
+void deleteRecord(HashTable* ht, int key)
+ 
+{
 
+    int index = hash(key);
+    int i = 0;
 
+    while (ht->table[index] != NULL) {
+        if (ht->table[index]->key == key) {
+            free(ht->table[index]);
+            ht->table[index] = NULL;
+            return;
+        }
 
+        i++;
+        index = quadraticProbe(key, i);
+    }
+}
 
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
+int main()
+ 
+{
+
+    HashTable ht;
+    initializeTable(&ht);
+
+    int choice;
+    do {
+        printf("1. Insert record\n");
+        printf("2. Search record\n");
+        printf("3. Delete record\n");
+        printf("4. Exit\n");
+        printf("Enter your choice: ");
+        scanf("%d", &choice);
+
+        switch (choice) {
+            case 1: {
+                Record* record = malloc(sizeof(Record));
+                printf("Enter key: ");
+                scanf("%d", &record->key);
+                printf("Enter value: ");
+                scanf("%s", record->value);
+                insertRecord(&ht, record);
+                break;
+            }
+
+            case 2: {
+                int searchKey;
+                printf("Enter key to search: ");
+                scanf("%d", &searchKey);
+                Record* result = searchRecord(&ht, searchKey);
+                if (result != NULL) {
+                    printf("Record found: Key = %d, Value = %s\n", result->key, result->value);
+                } else {
+                    printf("Record not found for key %d\n", searchKey);
+                }
+                break;
+            }
+
+            case 3: {
+                int deleteKey;
+                printf("Enter key to delete: ");
+                scanf("%d", &deleteKey);
+                deleteRecord(&ht, deleteKey);
+                break;
+            }
+
+            case 4: {
+                printf("Exiting...\n");
+                break;
+            }
+
+            default:
+                printf("Invalid choice. Please try again.\n");
+        }
+
+        printf("\n");
+    } while (choice != 4);
+
+    // Free allocated memory for records
+    int i;
+    for ( i = 0; i < TABLE_SIZE; i++) {
+        if (ht.table[i] != NULL) {
+            free(ht.table[i]);
+        }
+    }
+
+    return 0;
+}
 
 
 

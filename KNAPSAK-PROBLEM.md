@@ -1,12 +1,20 @@
+
 #include <stdio.h>
 
-// Function to find the maximum of two integers
-int max(int a, int b) {
-    return (a > b) ? a : b;
+
+int max(int a, int b)
+ 
+{
+    
+ return (a > b) ? a : b;
+
 }
 
-// Function to solve the 0/1 Knapsack Problem
-int knapsack(int W, int wt[], int val[], int n) {
+
+int knapsack(int W, int wt[], int val[], int n)
+
+ {
+    
     int i, w;
     int K[n + 1][W + 1];
 
@@ -25,8 +33,11 @@ int knapsack(int W, int wt[], int val[], int n) {
     return K[n][W];
 }
 
-// Main function
-int main() {
+
+int main() 
+
+{
+    
     int val[100]; // Values of the items
     int wt[100];  // Weights of the items
     int W;       // Maximum weight capacity of the knapsack

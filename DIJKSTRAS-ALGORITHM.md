@@ -1,11 +1,18 @@
 
+C code:
+  
 #include <stdio.h>
+
 #include <stdbool.h>
 
 #define INFINITY 9999
+
 #define MAX_SIZE 100
 
-void dijkstra(int graph[MAX_SIZE][MAX_SIZE], int source, int numVertices) {
+void dijkstra(int graph[MAX_SIZE][MAX_SIZE], int source, int numVertices) 
+
+{
+    
     int distance[MAX_SIZE];
     bool visited[MAX_SIZE];
     int i, j, minDistance, nextNode;
@@ -50,7 +57,10 @@ void dijkstra(int graph[MAX_SIZE][MAX_SIZE], int source, int numVertices) {
     }
 }
 
-int main() {
+int main() 
+
+{
+    
     int numVertices, source, i, j;
     int graph[MAX_SIZE][MAX_SIZE];
 

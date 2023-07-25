@@ -5,7 +5,11 @@
 #include <stdlib.h>
 
 // Structure for a node of AVL tree
-struct Node {
+
+struct Node 
+
+ {
+
     int key;
     struct Node *left;
     struct Node *right;
@@ -13,19 +17,29 @@ struct Node {
 };
 
 // Function to get the height of a node
-int getHeight(struct Node *node) {
-    if (node == NULL)
+
+int getHeight(struct Node *node) 
+
+{
+   
+     if (node == NULL)
         return 0;
     return node->height;
 }
 
 // Function to calculate the maximum of two integers
-int max(int a, int b) {
+
+int max(int a, int b) 
+
+{
     return (a > b) ? a : b;
 }
 
 // Function to create a new node with the given key
-struct Node* newNode(int key) {
+struct Node* newNode(int key) 
+
+{
+    
     struct Node* node = (struct Node*)malloc(sizeof(struct Node));
     node->key = key;
     node->left = NULL;
@@ -35,7 +49,11 @@ struct Node* newNode(int key) {
 }
 
 // Function to right rotate the subtree rooted with y
-struct Node* rightRotate(struct Node* y) {
+
+struct Node* rightRotate(struct Node* y)
+
+ {
+   
     struct Node* x = y->left;
     struct Node* T2 = x->right;
 
@@ -52,7 +70,11 @@ struct Node* rightRotate(struct Node* y) {
 }
 
 // Function to left rotate the subtree rooted with x
-struct Node* leftRotate(struct Node* x) {
+
+struct Node* leftRotate(struct Node* x)
+
+ {
+  
     struct Node* y = x->right;
     struct Node* T2 = y->left;
 
@@ -69,14 +91,22 @@ struct Node* leftRotate(struct Node* x) {
 }
 
 // Function to get the balance factor of a node
-int getBalance(struct Node* node) {
+
+int getBalance(struct Node* node)
+
+ {
+
     if (node == NULL)
         return 0;
     return getHeight(node->left) - getHeight(node->right);
 }
 
 // Function to insert a node into the AVL tree
-struct Node* insert(struct Node* node, int key) {
+
+
+struct Node* insert(struct Node* node, int key)
+
+ {
     // Perform the normal BST insertion
     if (node == NULL)
         return newNode(key);
@@ -119,7 +149,11 @@ struct Node* insert(struct Node* node, int key) {
 }
 
 // Function to find the node with minimum key value
-struct Node* minValueNode(struct Node* node) {
+
+struct Node* minValueNode(struct Node* node) 
+
+{
+
     struct Node* current = node;
 
     while (current->left != NULL)
@@ -129,7 +163,11 @@ struct Node* minValueNode(struct Node* node) {
 }
 
 // Function to delete a node from the AVL tree
-struct Node* deleteNode(struct Node* root, int key) {
+
+struct Node* deleteNode(struct Node* root, int key)
+
+ {
+
     // Perform standard BST delete
     if (root == NULL)
         return root;
@@ -199,7 +237,10 @@ struct Node* deleteNode(struct Node* root, int key) {
 }
 
 // Function to print the AVL tree in inorder traversal
-void inorder(struct Node* root) {
+void inorder(struct Node* root) 
+
+{
+
     if (root != NULL) {
         inorder(root->left);
         printf("%d ", root->key);
@@ -207,7 +248,10 @@ void inorder(struct Node* root) {
     }
 }
 
-int main() {
+int main() 
+
+{
+
     struct Node* root = NULL;
     int choice, key;
 
@@ -252,17 +296,26 @@ int main() {
 # PREORDER TRAVERSAL
 
 #include <stdio.h>
+
 #include <stdlib.h>
 
 // Binary tree node structure
-struct Node {
+
+
+struct Node
+ {
+
     int data;
     struct Node* left;
     struct Node* right;
 };
 
 // Function to create a new node
-struct Node* createNode(int data) {
+
+struct Node* createNode(int data)
+
+ {
+
     struct Node* newNode = (struct Node*)malloc(sizeof(struct Node));
     newNode->data = data;
     newNode->left = newNode->right = NULL;
@@ -270,7 +323,11 @@ struct Node* createNode(int data) {
 }
 
 // Function to perform preorder traversal and store the result in a file
-void preorderTraversalToFile(struct Node* root, FILE* file) {
+
+void preorderTraversalToFile(struct Node* root, FILE* file) 
+
+{
+
     if (root == NULL)
         return;
 
@@ -284,7 +341,10 @@ void preorderTraversalToFile(struct Node* root, FILE* file) {
     preorderTraversalToFile(root->right, file);
 }
 
-int main() {
+int main()
+
+ {
+
     // Create a binary tree
     struct Node* root = createNode(1);
     root->left = createNode(2);
@@ -317,17 +377,27 @@ int main() {
 # POST ORDER TRAVERSAL
 
 #include <stdio.h>
+
+
 #include <stdlib.h>
 
 // Binary tree node structure
-struct Node {
+
+struct Node
+
+ {
+
     int data;
     struct Node* left;
     struct Node* right;
 };
 
 // Function to create a new node
-struct Node* createNode(int data) {
+
+struct Node* createNode(int data) 
+
+{
+
     struct Node* newNode = (struct Node*)malloc(sizeof(struct Node));
     newNode->data = data;
     newNode->left = newNode->right = NULL;
@@ -335,7 +405,11 @@ struct Node* createNode(int data) {
 }
 
 // Function to perform preorder traversal and store the result in a file
-void preorderTraversalToFile(struct Node* root, FILE* file) {
+
+void preorderTraversalToFile(struct Node* root, FILE* file) 
+
+{
+
     if (root == NULL)
         return;
 
@@ -349,7 +423,10 @@ void preorderTraversalToFile(struct Node* root, FILE* file) {
     preorderTraversalToFile(root->right, file);
 }
 
-int main() {
+int main()
+
+ {
+
     // Create a binary tree
     struct Node* root = createNode(1);
     root->left = createNode(2);
